@@ -46,7 +46,8 @@ export default class ShowOnScrollStrategy extends ShowStrategy {
 		);
 
 		if ( this.settings.scroll_selector ) {
-			this.$( this.settings.scroll_selector ).scroll(
+			this.$( this.settings.scroll_selector ).on(
+				'scroll',
 				throttle( () => this.scroll(), REFRESH_INTERVAL )
 			);
 		}

@@ -58,16 +58,15 @@ export default class ShowOnHoverStrategy extends ShowStrategy {
 				.show()
 				.offset( position )
 				.css( 'visibility', 'visible' )
-				.hover(
-					() => clearTimeout( $button.attr( TIMEOUT_ATTR ) ),
-					() =>
-						$button.attr(
-							TIMEOUT_ATTR,
-							setTimeout( () => {
-								$img.removeClass( 'pm-hover' );
-								$button.remove();
-							}, HIDE_DELAY )
-						)
+				.on( 'mouseenter', () => clearTimeout( $button.attr( TIMEOUT_ATTR ) ) )
+				.on( 'mouseleave', () =>
+					$button.attr(
+						TIMEOUT_ATTR,
+						setTimeout( () => {
+							$img.removeClass( 'pm-hover' );
+							$button.remove();
+						}, HIDE_DELAY )
+					)
 				);
 		} );
 

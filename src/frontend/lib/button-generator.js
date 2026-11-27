@@ -54,7 +54,7 @@ export default class ButtonGenerator {
 		return this.$element
 			.clone( false )
 			.attr( 'href', href )
-			.click( ( event ) => {
+			.on( 'click', ( event ) => {
 				event.preventDefault();
 				event.stopPropagation();
 

@@ -3,9 +3,9 @@ Contributors: xstheme, mamun3d
 Donate link: https://www.xstheme.com/
 Tags: pinterest, pin it button, social sharing, images, social media
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -87,6 +87,10 @@ From [xstheme.com](https://www.xstheme.com/wp-pin-master-pro/).
 3. The pin button on hover over a post image
 
 == Changelog ==
+
+= 1.0.1 =
+* Tested with WordPress 7.2 and PHP 8.6.
+* Replaced deprecated jQuery event shorthands (`.hover()`, `.click()`, `.scroll()`) with `.on()` to stay clean under jQuery Migrate 3.6 and ready for jQuery 4.
 
 = 1.0.0 =
 * Initial release: hover pin button, configurable description sources, style controls with live preview, Follow and Board widgets, Elementor No-Pin control, and a modern REST-based settings screen.
